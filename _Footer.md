@@ -1,1 +1,1 @@
-copy; 2015 Jessica Kincaid
+&copy; 2015 Jessica Kincaid
